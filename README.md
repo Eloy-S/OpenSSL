@@ -58,8 +58,6 @@ OpenSSL/
 
 ## 📸 Evidencias de Ejecución (Capturas)
 
-> 💡 **Nota:** Guarda tus dos capturas dentro de la carpeta `img/` con los nombres `inicio.png` y `proceso_cifrado.png` para que se visualicen automáticamente aquí.
-
 ### 1. Interfaz de Inicio (Formulario de Entrada)
 Vista inicial de la aplicación web adaptada con **Bootstrap 5**, permitiendo al usuario ingresar el texto confidencial o mensaje a proteger antes de ejecutar el proceso criptográfico.
 
@@ -119,7 +117,7 @@ A partir de **PHP 7.2**, la extensión **Libsodium** viene integrada de forma na
 
 - **Universidad:** Universidad Tecnológica de Panamá (UTP)
 - **Facultad:** Facultad de Ingeniería en Sistemas Computacionales (FISC)
-- **Asignatura:** Desarrollo Web VII — Grupo `1S3122`
+- **Asignatura:** Desarrollo Web — Grupo `1S3122`
 - **Docente:** Ing. Irina Fong
 - **Estudiante:** Eloy Samaniego
 - **Repositorio:** [github.com/Eloy-S/OpenSSL](https://github.com/Eloy-S/OpenSSL.git)
