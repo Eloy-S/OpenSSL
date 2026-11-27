@@ -119,5 +119,5 @@ A partir de **PHP 7.2**, la extensión **Libsodium** viene integrada de forma na
 - **Facultad:** Facultad de Ingeniería en Sistemas Computacionales (FISC)
 - **Asignatura:** Desarrollo Web — Grupo `1S3122`
 - **Docente:** Ing. Irina Fong
-- **Estudiante:** Eloy Samaniego
+- **Estudiantes:** Eloy Samaniego y Jennifer Yao
 - **Repositorio:** [github.com/Eloy-S/OpenSSL](https://github.com/Eloy-S/OpenSSL.git)
